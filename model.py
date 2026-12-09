@@ -87,8 +87,24 @@ def trainable_fraction(trainable_count, total_count):
     # TODO: return the fraction of parameters that are trainable.
     return float(trainable_count / total_count)
 
-# Step 9 - build_instruction_examples (not yet solved)
-# TODO: implement
+# Step 9 - build_instruction_examples
+def build_instruction_examples():
+    """Return a small list of {'instruction', 'response'} dicts for SFT."""
+    ls = [
+        {
+            'instruction': 'Count the number of vowels in the given word ELEPHANT',
+            'response': 'The number of vowels in the word is 3',
+        },
+        {
+            'instruction': 'Reverse the word PYTHON.',
+            'response': 'NOHTYP',
+        },
+        {
+            'instruction': 'What is the capital of Japan?',
+            'response': 'The capital of Japan is Tokyo.',
+        },
+    ]
+    return ls
 
 # Step 10 - format_instruction_example (not yet solved)
 # TODO: implement
